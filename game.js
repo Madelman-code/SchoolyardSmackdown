@@ -1184,9 +1184,6 @@
         ctx.fillStyle = '#fff'; ctx.font = '22px Arial';
         ctx.fillText('Press ENTER to Continue', canvas.width/2, cy + 110);
         ctx.globalAlpha = 1;
-
-        ctx.fillStyle = '#aaa'; ctx.font = '16px Arial';
-        ctx.fillText('Press S for Shop', canvas.width/2, cy + 140);
     }
 
     function drawPaused() {
@@ -1582,6 +1579,7 @@
         gameTime = 0; frameCount = 0; kills = 0;
         spawnTimer = 0; bossIdx = 0;
         cam = { x: 0, y: 0, shakeAmt: 0 };
+        runUps = {};
 
         // Scatter cell phones (totems) around the map
         for (let i = 0; i < 6; i++) {
